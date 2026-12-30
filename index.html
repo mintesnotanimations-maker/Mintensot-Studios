@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mintesnot Studios – Ethiopian 2D Animation &amp; Visual Storytelling</title>
+    <meta
+      name="description"
+      content="Mintesnot Studios, founded by Ethiopian 2D animator Mintesnot Yemsahsewa (mint_snot), creates 2D animations, music videos, and stories across Africa."
+    />
+    <meta
+      name="keywords"
+      content="Mintesnot Yemsahsewa, mintesnot yesmashewa, mint_snot, mint_snot animation, mintesnot, mintesnot animation, Mintesnot Studios, 2d animators, Ethiopian 2d animators, Ethiopian 2d animations, Africa 2d animators, African animation studio, who is mintesnot, 2d animation maker, Ethiopian animation studio, 2D animation Ethiopia, Addis Ababa animator, 2D animated music videos, character animation, 2D animation production, storyboarding, background design, animation rigging, commercial animation, visual storytelling, independent animation studio"
+    />
+    <meta name="author" content="Mintesnot Yemsahsewa" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#060609" />
+    <link rel="canonical" href="https://mintesnotstudios.com/" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mintesnotstudios.com/" />
+    <meta property="og:site_name" content="Mintesnot Studios" />
+    <meta property="og:title" content="Mintesnot Studios – Ethiopian 2D Animation &amp; Visual Storytelling" />
+    <meta
+      property="og:description"
+      content="Mintesnot Studios, founded by Ethiopian 2D animator Mintesnot Yemsahsewa (mint_snot), creates 2D animations, music videos, and stories across Africa."
+    />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mintesnot Studios – Ethiopian 2D Animation &amp; Visual Storytelling" />
+    <meta
+      name="twitter:description"
+      content="Mintesnot Studios, founded by Ethiopian 2D animator Mintesnot Yemsahsewa (mint_snot), creates 2D animations, music videos, and stories across Africa."
+    />
+
+    <!-- Typography: Outfit (display) + Plus Jakarta Sans (body) + Noto Sans Ethiopic (Amharic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "Mintesnot Studios",
+            "alternateName": ["mint_snot", "mint_snot animation", "mintesnot animation"],
+            "url": "https://mintesnotstudios.com",
+            "telephone": "+21940134880",
+            "slogan": "Imagination in Motion.",
+            "description": "Independent Ethiopian 2D animation, film, creative production, and visual storytelling studio founded by Mintesnot Yemsahsewa.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "ET"
+            },
+            "areaServed": ["Ethiopia", "Africa", "Worldwide"],
+            "founder": {
+              "@type": "Person",
+              "name": "Mintesnot Yemsahsewa",
+              "alternateName": ["Mintesnot", "mintesnot yesmashewa", "mint_snot", "mintesnot animation"],
+              "jobTitle": "Founder & 2D Animator",
+              "telephone": "+21940134880",
+              "nationality": "Ethiopian",
+              "homeLocation": {
+                "@type": "Country",
+                "name": "Ethiopia"
+              },
+              "knowsAbout": [
+                "2D Animation",
+                "Character Animation",
+                "Storyboarding",
+                "Animated Music Videos",
+                "Background Design",
+                "Animation Rigging",
+                "Visual Storytelling"
+              ],
+              "sameAs": [
+                "https://www.tiktok.com/@mint_snot",
+                "https://www.instagram.com/mint_snot_/",
+                "https://www.youtube.com/@mint_snot-yess"
+              ]
+            },
+            "sameAs": [
+              "https://www.tiktok.com/@mint_snot",
+              "https://www.instagram.com/mint_snot_/",
+              "https://www.youtube.com/@mint_snot-yess"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "name": "Mintesnot Studios",
+            "url": "https://mintesnotstudios.com"
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Who is Mintesnot?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Mintesnot Yemsahsewa (known online as mint_snot) is an Ethiopian 2D animator, 2D animation maker, and visual storyteller who founded Mintesnot Studios in Ethiopia."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What does Mintesnot Studios create?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Mintesnot Studios produces 2D animation, character design, animated music videos, commercial and advertising animation, storyboarding, background design, animation rigging, and visual storytelling."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme flash: Dark mode default unless visitor explicitly picked light -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('mintesnot-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

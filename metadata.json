@@ -1,0 +1,6 @@
+{
+  "name": "Mintesnot Studios",
+  "description": "Official website of Mintesnot Studios, an independent 2D animation and visual storytelling studio based in Ethiopia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
