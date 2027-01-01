@@ -235,6 +235,87 @@ export const STUDIO_SERVICES: ServiceItem[] = [
   },
 ];
 
+export type AnimationToolIconKey = 'layers' | 'bone' | 'paintbrush' | 'box' | 'smartphone';
+
+export interface AnimationToolItem {
+  id: string;
+  index: string;
+  name: string;
+  tier: 'primary' | 'secondary' | 'occasional';
+  usageLabel: string;
+  platform: string;
+  description: string;
+  icon: AnimationToolIconKey;
+  logoPath?: string;
+  logoPadded?: boolean;
+}
+
+export const ANIMATION_TOOLS: AnimationToolItem[] = [
+  {
+    id: 'adobe-animate',
+    index: '01',
+    name: 'Adobe Animate',
+    tier: 'primary',
+    usageLabel: 'Primary · Most Used',
+    platform: 'Desktop',
+    description:
+      'My main animation software for day-to-day 2D character animation, timing, clean-up, and expressive scenes.',
+    icon: 'layers',
+    logoPath: '/assets/aistudio/image_2e3f3958.png',
+    logoPadded: false,
+  },
+  {
+    id: 'moho',
+    index: '02',
+    name: 'Moho',
+    tier: 'secondary',
+    usageLabel: 'Secondary · Select Projects',
+    platform: 'Desktop',
+    description:
+      'My second choice for specific projects that benefit from 2D rigging and bone-driven character motion.',
+    icon: 'bone',
+    logoPath: '/assets/aistudio/image_8106c279.png',
+    logoPadded: true,
+  },
+  {
+    id: 'krita',
+    index: '03',
+    name: 'Krita',
+    tier: 'occasional',
+    usageLabel: 'Sometimes',
+    platform: 'Desktop',
+    description:
+      'Used occasionally for hand-drawn sketches, frame-by-frame tests, and painted background work.',
+    icon: 'paintbrush',
+    logoPath: '/assets/aistudio/image_0d0a6693.png',
+    logoPadded: true,
+  },
+  {
+    id: 'blender',
+    index: '04',
+    name: 'Blender',
+    tier: 'occasional',
+    usageLabel: 'Sometimes',
+    platform: 'Desktop',
+    description:
+      'Used occasionally for 3D scene references, camera planning, and extra visual depth.',
+    icon: 'box',
+    logoPath: '/assets/aistudio/image_c7c087e0.png',
+    logoPadded: true,
+  },
+  {
+    id: 'flipaclip',
+    index: '05',
+    name: 'FlipaClip',
+    tier: 'occasional',
+    usageLabel: 'Sometimes · On Phone',
+    platform: 'Mobile',
+    description:
+      'Used on mobile for quick frame-by-frame ideas, rough animation tests, and sketching on the go.',
+    icon: 'smartphone',
+  },
+];
+
 export const PORTFOLIO_CATEGORIES: ('All' | PortfolioCategory)[] = [
   'All',
   'Long-form Films',
